@@ -1,3 +1,5 @@
+# Wildcards
+
 ## Function Structure
 
 Wildcard String: `"fn[fName]([args])*{-[code]-}"`

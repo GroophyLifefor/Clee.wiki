@@ -1,3 +1,5 @@
+# Wildcards
+
 ## Initializer
 
 Wildcard String: `"@init"`
